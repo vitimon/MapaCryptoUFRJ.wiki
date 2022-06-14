@@ -15,4 +15,4 @@ Para adicionar informações preencha o [formulário](https://docs.google.com/fo
 | [Uma Análise Comparativa da Arquitetura e Desempenho de Plataformas de Corrente de Blocos Permissionadas para Contratos Inteligentes](https://www.gta.ufrj.br/ftp/gta/TechReports/TCS21.pdf) | Thomaz, G. A., Camilo, G. F., Souza, L. A. C., and Duarte, O. C. M. B.  | 2021/08| Universidade Federal do Rio de Janeiro - GTA/COPPE/UFRJ |
 | [Architecture and Performance Comparison of Permissioned Blockchains Platforms for Smart Contracts](http://www.gta.ufrj.br/ftp/gta/TechReports/TCS21a.pdf) | Thomaz, G. A., Camilo, G. F., Souza, L. A. C., and Duarte, O. C. M. B.  | 2021/12| Universidade Federal do Rio de Janeiro - GTA/COPPE/UFRJ |
 | [DAGSec: A hybrid distributed ledger architecture for the secure management of the Internet of Things](https://www.gta.ufrj.br/ftp/gta/TechReports/ACS21.pdf) | Thomaz, G. A., Camilo, G. F., Souza, L. A. C., and Duarte, O. C. M. B.  | 2021/12| Universidade Federal do Rio de Janeiro - GTA/COPPE/UFRJ |
-[\\:] # (| [TITLE](link) | Althor  | YYYY/MM| Inst |)
+[\\]: # (| [TITLE](link) | YYYY/MM | Author  |  Inst |)
