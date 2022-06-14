@@ -7,4 +7,6 @@ Para adicionar informações preencha o [formulário](https://docs.google.com/fo
 * Cripta UFRJ
 
 ## Produção Acadêmica
-* 
+| Título & Link | Autores | Data de Publicação | Laboratório - Departamento |
+| :---: | :---: | :---: | :---: |
+|Mock Article | Author, Mock | 3232/32/32 | MockLab - MockInstitute |
